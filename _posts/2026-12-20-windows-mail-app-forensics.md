@@ -3,6 +3,7 @@ title: "Windows Mail App Forensics"
 date: 2026-12-20 12:00:00 +0200
 categories: [Digital Forensics]
 tags: [forensics, dfir, windows, email, registry, hxstore, ese, userassist, store-vol, regripper, incident-response, artifact-analysis]
+mermaid: true
 ---
 
 This post covers the forensic acquisition and analysis of the built-in Windows 10/11 Mail app. It walks through both storage models you will run into during an exam: the legacy Comms/Unistore model (with its `store.vol` ESE database) and the newer `HxStore.hxd` format used by the modern Mail/Outlook app. It also covers how to prove the app was actually used through registry artifacts such as UserAssist, and how to pull readable text out of the binary stores with `strings`.
